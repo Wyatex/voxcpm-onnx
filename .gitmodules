@@ -1,0 +1,3 @@
+[submodule "VoxCPM"]
+	path = VoxCPM
+	url = https://github.com/Herta-ai/VoxCPM.git
